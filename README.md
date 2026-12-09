@@ -300,6 +300,6 @@ Deploy behind TLS and an authenticating reverse proxy, replace both password lit
 
 GPL-3.0 — see [LICENSE](LICENSE).
 
-`LICENSE` is the stock GNU GPL v3 text; the `<year> <name of author>` placeholders in the "How to Apply" appendix are unfilled, so no project-specific copyright line is recorded in the file. The bundled landing page credits X1ag and DeCoded, and the 21 commits in this repository (2023-03-26 → 2023-04-08) are authored by `httpshotmaker`.
+`LICENSE` is the stock GNU GPL v3 text; the `<year> <name of author>` placeholders in the "How to Apply" appendix are unfilled, so no project-specific copyright line is recorded in the file. The bundled landing page credits X1ag and DeCoded, and the 21 commits up to 2023-04-08 are authored by `httpshotmaker`.
 
 There is no warranty, as stated by the license.
